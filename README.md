@@ -1,9 +1,5 @@
 ## Hi there 👋
-
-
-**sambhavi15khare/sambhavi15khare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-# 💫 About Me:
-👋 Hi! I'm Sambhavi Khare.<br><br>💻 Python Developer<br>🌐 Web Development Enthusiast<br>🔐 Cybersecurity Learner<br>🎨 UI/Graphic Design Lover<br><br>I enjoy transforming ideas into practical, user-friendly projects while constantly learning new technologies.
+I'm Sambhavi Khare.<br><br>💻 Python Developer<br>🌐 Web Development Enthusiast<br>🔐 Cybersecurity Learner<br>🎨 UI/Graphic Design Lover<br><br>I enjoy transforming ideas into practical, user-friendly projects while constantly learning new technologies.
 💡 Fun fact: I believe a good project should work well and look good. And I love turning ideas into projects—and making them look as good as they work.
 
 ## 🌐 Socials:
