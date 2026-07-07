@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 **sambhavi15khare/sambhavi15khare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 # 💫 About Me:
 👋 Hi! I'm Sambhavi Khare.<br><br>💻 Python Developer<br>🌐 Web Development Enthusiast<br>🔐 Cybersecurity Learner<br>🎨 UI/Graphic Design Lover<br><br>I enjoy transforming ideas into practical, user-friendly projects while constantly learning new technologies.
@@ -27,6 +27,4 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=sambhavi15khare&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
